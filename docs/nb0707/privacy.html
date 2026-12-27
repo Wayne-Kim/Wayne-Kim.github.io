@@ -31,8 +31,9 @@
 </section>
 <section><h2>광고와 Google AdMob</h2>
 <p>Google 모바일 광고 SDK는 광고를 제공하고 효과를 측정하며 부정행위를 막기 위해 데이터를 수집하고 Google과 공유합니다. Android 1.0.0, 1.4.0, 1.4.2에서는 앱을 시작하거나 광고 기능을 이용할 때 SDK가 작동할 수 있습니다.</p>
-<p>Android 1.4.3에서는 ‘Load optional ad’를 처음 선택할 때 광고 설정에 사용할 연령대를 묻습니다. 생년월일은 묻지 않으며 게임은 연령대 선택을 실행 중에만 기억합니다. 게임은 만 18세 미만을 선택한 경우 Google의 동의 절차에 미성년자 보호 설정을 적용합니다. 연령대 선택을 취소하면 광고를 요청하지 않으며 계속 플레이할 수 있습니다.</p>
-<p>Google의 동의 확인 절차에서 광고 요청이 허용되면 개인 맞춤이 아닌 광고만 요청합니다. Google은 동의 설정을 기기에 저장할 수 있습니다. Google이 동의 설정 변경 기능을 제공하는 경우 ‘Ability Gym’에 ‘Ad privacy options’가 표시됩니다.</p>
+<p>Android 1.4.3에서는 ‘Ability Gym’의 ‘Ad privacy options’ 또는 ‘Load optional ad’를 처음 선택할 때 연령대를 묻습니다. 생년월일은 묻지 않으며 선택한 연령대는 게임을 실행하는 동안에만 기억합니다. 연령대 선택을 취소해도 게임을 계속할 수 있습니다.</p>
+<p>광고 개인정보 설정을 열어도 광고를 요청하지 않습니다. 만 18세 이상을 선택하면 Google에 연결해 이 기기에서 확인하거나 변경할 수 있는 동의 항목이 있는지 확인합니다. Google은 선택 내용을 기기에 저장할 수 있습니다. 만 18세 미만을 선택하면 게임에서 안내만 표시합니다.</p>
+<p>‘Load optional ad’를 선택하고 Google의 동의 절차에서 광고 요청이 허용된 경우에만 개인 맞춤이 아닌 광고를 요청합니다. 만 18세 미만을 선택한 경우 Google의 동의 절차와 광고 요청에 미성년자 보호 설정을 적용합니다.</p>
 <p>처리 항목은 IP 주소와 이를 이용해 추정한 대략적인 위치, 앱 실행·탭·광고 조회 같은 상호작용, 오류·비정상 종료와 성능 진단 정보, 앱 세트 ID 등 기기 또는 기타 식별자입니다. 광고 ID는 Android 설정과 연령에 따른 보호 설정 등에서 허용하는 경우에만 이용할 수 있습니다. GPS를 이용해 위치를 추적하지 않습니다.</p>
 <p>Google로 보내는 SDK 데이터는 전송 중 암호화됩니다. Google은 서비스 운영, 보안과 법적 의무 등 목적에 따라 서로 다른 기간 동안 보관하며 미국 등 이용자 거주국 외의 국가에서 처리할 수 있습니다. Android의 광고 설정에서 지원되는 경우 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
 <p><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=ko" rel="noreferrer">Google 모바일 광고 SDK의 처리 항목</a> · <a href="https://policies.google.com/technologies/partner-sites?hl=ko" rel="noreferrer">Google의 데이터 이용 방식</a> · <a href="https://policies.google.com/technologies/retention?hl=ko" rel="noreferrer">Google 보관 정책</a></p>
@@ -68,8 +69,9 @@
 </section>
 <section><h3>Advertising and Google AdMob</h3>
 <p>The Google Mobile Ads SDK collects data and shares it with Google to deliver and measure ads, analyze usage and prevent fraud. In Android versions 1.0.0, 1.4.0 and 1.4.2, the SDK may run when the game starts or when you use an ad feature.</p>
-<p>In Android version 1.4.3, the first time you select Load optional ad in a session, the game asks for your age group to configure ads. The game does not ask for your birth date and remembers the age group only for the current session. If you select the under-18 option, the game enables protections for minors in Google’s consent process. If you cancel the age prompt, the game does not request an ad and you can keep playing.</p>
-<p>The game requests only non-personalized ads, and only when Google’s consent check allows a request. Google may store your consent choices on the device. When Google requires a way to change your privacy choices, Ad privacy options appears in Ability Gym.</p>
+<p>In Android version 1.4.3, the game asks for your age group the first time you select Ad privacy options in Ability Gym or Load optional ad. It does not ask for your date of birth. It remembers your age group only for the current session. You can cancel and keep playing.</p>
+<p>Opening the privacy settings does not request an ad. If you select 18 or older, the game contacts Google to check which choices you can review or change on this device. Google may store your choices on the device. If you select Under 18, the game displays a local notice only.</p>
+<p>The game requests only non-personalized ads, and only after you select Load optional ad and Google’s consent process allows a request. For players who select Under 18, the game applies protections for minors in both Google’s consent process and the ad request.</p>
 <p>Data may include your IP address and an approximate location inferred from it, app launches, taps and ad views, crash logs, diagnostic and performance data, and device or other identifiers such as the App Set ID. Use of the advertising ID depends on Android settings and age protections. The game does not use GPS to track your location.</p>
 <p>The SDK encrypts data in transit. Google keeps different types of data for different periods based on their purpose, security needs and legal obligations. Processing may take place outside your country, including in the United States. Where available, Android’s ads settings let you reset or delete your advertising ID.</p>
 <p><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=en" rel="noreferrer">Google Mobile Ads SDK disclosures</a> · <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noreferrer">How Google uses data</a> · <a href="https://policies.google.com/technologies/retention?hl=en" rel="noreferrer">Google retention policy</a></p>
